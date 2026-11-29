@@ -1663,7 +1663,7 @@
 
 
     // Populate direct email via JS so Cloudflare proxies never mask it
-    (function() {
+    document.addEventListener('DOMContentLoaded', function() {
       const at = String.fromCharCode(64);
       const addr = 'rohanmariadas' + at + 'gmail.com';
       const el = document.getElementById('direct-email-link');
@@ -1675,7 +1675,7 @@
         a.href = 'mailto:' + addr;
         a.textContent = addr;
       });
-    })();
+    });
 
   </script>
 
@@ -1683,9 +1683,9 @@
   <div class="cal-modal-overlay" id="cal-modal" onclick="if(event.target===this) closeCalModal()">
     <div class="cal-modal" role="dialog" aria-modal="true" aria-label="Book a 30-Min Call">
       <div class="cal-modal-header">
-        <span class="cal-modal-title">Book a 30-Min Call — Live Availability &amp; Timezones</span>
+        <span class="cal-modal-title">Schedule a Call — Live Availability &amp; Timezones</span>
         <div class="cal-modal-actions">
-          <a class="cal-open-ext" href="https://calendar.app.google/WoxRVyiCwZuoLwxg9" target="_blank" rel="noopener">Open in New Tab ↗</a>
+          <a class="cal-open-ext" href="https://calendly.com/rohanmariadas/15min" target="_blank" rel="noopener">Open in New Tab ↗</a>
           <button type="button" class="cal-close-btn" onclick="closeCalModal()" aria-label="Close">✕</button>
         </div>
       </div>
@@ -1697,9 +1697,9 @@
           <a href="https://revgenius.slack.com/team/U0B57T86E03" target="_blank" rel="noopener" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">💬 Slack (RevGenius)</a>
         </div>
       </div>
-      <iframe class="cal-iframe" id="cal-iframe" data-src="https://calendar.app.google/WoxRVyiCwZuoLwxg9" title="Google Calendar Appointment Schedule"></iframe>
+      <iframe class="cal-iframe" id="cal-iframe" data-src="https://calendly.com/rohanmariadas/15min?hide_gdpr_banner=1&background_color=0f131c&text_color=ffffff&primary_color=ffffff" title="Google Calendar Appointment Schedule"></iframe>
     </div>
   </div>
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6252545aabe1ae6',t:'MTc5NTk5MjM1Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6252545aabe1ae6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6253a144f841ae6',t:'MTc5NTk5MzIwOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6253a144f841ae6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
