@@ -1484,7 +1484,7 @@
           <div class="res-headline">MBA Candidate (Business Analytics &amp; AI) | Market Intelligence &amp; B2B Business Development</div>
           <div class="res-contact">
             Paris, France &nbsp;|&nbsp; +33 7 66 99 72 34 &nbsp;|&nbsp;
-            <a href="/cdn-cgi/l/email-protection#592b363138377734382b3038743d382a193e2b3c37363b353c743c34773a3634"><span class="__cf_email__" data-cfemail="d1a3beb9b0bfffbcb0a3b8b0fcb5b0a291b6a3b4bfbeb3bdb4fcb4bcffb2bebc">[email&#160;protected]</span></a> &nbsp;|&nbsp;
+            <a href="/cdn-cgi/l/email-protection#a2d0cdcac3cc8ccfc3d0cbc38fc6c3d1e2c5d0c7cccdc0cec78fc7cf8cc1cdcf"><span class="__cf_email__" data-cfemail="ddafb2b5bcb3f3b0bcafb4bcf0b9bcae9dbaafb8b3b2bfb1b8f0b8b0f3beb2b0">[email&#160;protected]</span></a> &nbsp;|&nbsp;
             <a href="https://www.linkedin.com/in/rohanmdas" target="_blank">linkedin.com/in/rohanmdas</a> &nbsp;|&nbsp;
             <a href="https://github.com/rohanmdas" target="_blank">github.com/rohanmdas</a>
           </div>
@@ -1661,6 +1661,17 @@
       if (e.key === 'Escape') closeCalModal();
     });
 
+
+    // Populate direct email via JS so Cloudflare proxies never mask it
+    (function() {
+      const el = document.getElementById('direct-email-link');
+      if (el) {
+        const addr = ['rohanmariadas', 'gmail.com'].join('@');
+        el.href = 'mailto:' + addr;
+        el.textContent = '✉️ ' + addr;
+      }
+    })();
+
   </script>
 
   <!-- Google Calendar Appointment Schedule Popup Modal -->
@@ -1677,12 +1688,12 @@
         <span>Need to reach me directly?</span>
         <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
           <a href="tel:+33766997234" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">📞 +33 7 66 99 72 34</a>
-          <a href="/cdn-cgi/l/email-protection#7a0815121b14171e1b093a1d171b131654191517" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">✉️ <span class="__cf_email__" data-cfemail="d0a2bfb8b1bebdb4b1a390b7bdb1b9bcfeb3bfbd">[email&#160;protected]</span></a>
+          <a id="direct-email-link" href="#" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">✉️ Email Me</a>
         </div>
       </div>
       <iframe class="cal-iframe" id="cal-iframe" data-src="https://calendar.app.google/WoxRVyiCwZuoLwxg9" title="Google Calendar Appointment Schedule"></iframe>
     </div>
   </div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62515b8f9e91ae6',t:'MTc5NTk5MTcxOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62515b8f9e91ae6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
