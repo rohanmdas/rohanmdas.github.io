@@ -944,6 +944,141 @@
       color: #ffffff !important;
     }
 
+
+    /* === GLOBAL TEXT VISIBILITY FIX: ALL EXPANDED DETAIL BOXES === */
+    .exp-card .card-details {
+      background: rgba(6, 10, 18, 0.65) !important;
+      border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+      color: #f1f5f9 !important;
+    }
+    .exp-card .detail-box {
+      background: rgba(15, 23, 42, 0.78) !important;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
+      color: #f1f5f9 !important;
+      backdrop-filter: blur(8px);
+    }
+    .exp-card .detail-box h4 {
+      color: #ffffff !important;
+      opacity: 0.95 !important;
+    }
+    .exp-card .detail-box li,
+    .exp-card .detail-box p {
+      color: #e2e8f0 !important;
+    }
+    .exp-card .detail-box strong {
+      color: #ffffff !important;
+    }
+    /* Ensure 1-Page Resume & Full CV tabs show ONLY Resume / Full CV cleanly */
+    body.view-resume .hero,
+    body.view-resume .approach-bar,
+    body.view-cv .hero,
+    body.view-cv .approach-bar {
+      display: none !important;
+    }
+    /* Book 30-Min Call button styling */
+    .btn-cal {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff !important;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.16s ease;
+    }
+    .btn-cal:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.48);
+      transform: translateY(-1px);
+    }
+
+
+    /* === GOOGLE CALENDAR AVAILABILITY POPUP MODAL === */
+    .cal-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(5, 7, 12, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+    .cal-modal-overlay.active {
+      display: flex;
+    }
+    .cal-modal {
+      width: 100%;
+      max-width: 820px;
+      height: 84vh;
+      max-height: 760px;
+      background: #0f131c;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .cal-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1.25rem;
+      background: #0a0d14;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    }
+    .cal-modal-title {
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+    .cal-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+    .cal-open-ext {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.20);
+    }
+    .cal-open-ext:hover {
+      background: rgba(255, 255, 255, 0.10);
+      color: #ffffff;
+    }
+    .cal-close-btn {
+      background: rgba(255, 255, 255, 0.10);
+      color: #ffffff;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      font-size: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cal-close-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .cal-iframe {
+      flex: 1;
+      width: 100%;
+      border: 0;
+      background: #ffffff;
+    }
+
   </style>
 </head>
 <body>
@@ -974,9 +1109,10 @@
         </p>
         <div class="hero-actions">
           <div class="btn-primary-wrap">
-            <a class="btn-primary" href="/cdn-cgi/l/email-protection#34465b5c555a1a5955465d5519505547745346515a5b5658511951591a575b59">Get in touch</a>
+            <button type="button" class="btn-primary" href="mailto:rohan.maria-das@grenoble-em.com" onclick="openCalModal()" style="cursor:pointer;">Get in touch</button>
           </div>
           <button class="btn-ghost" id="jump-resume">Download CV &rarr;</button>
+          
         </div>
       </div>
 
@@ -1348,7 +1484,7 @@
           <div class="res-headline">MBA Candidate (Business Analytics &amp; AI) | Market Intelligence &amp; B2B Business Development</div>
           <div class="res-contact">
             Paris, France &nbsp;|&nbsp; +33 7 66 99 72 34 &nbsp;|&nbsp;
-            <a href="/cdn-cgi/l/email-protection#2c5e43444d4202414d5e454d01484d5f6c4b5e4942434e4049014941024f4341"><span class="__cf_email__" data-cfemail="384a575059561655594a5159155c594b785f4a5d56575a545d155d55165b5755">[email&#160;protected]</span></a> &nbsp;|&nbsp;
+            <a href="/cdn-cgi/l/email-protection#592b363138377734382b3038743d382a193e2b3c37363b353c743c34773a3634"><span class="__cf_email__" data-cfemail="d1a3beb9b0bfffbcb0a3b8b0fcb5b0a291b6a3b4bfbeb3bdb4fcb4bcffb2bebc">[email&#160;protected]</span></a> &nbsp;|&nbsp;
             <a href="https://www.linkedin.com/in/rohanmdas" target="_blank">linkedin.com/in/rohanmdas</a> &nbsp;|&nbsp;
             <a href="https://github.com/rohanmdas" target="_blank">github.com/rohanmdas</a>
           </div>
@@ -1501,6 +1637,52 @@
       if (pill) pill.textContent = isOpen ? 'Collapse ↑' : 'Expand ↓';
     }
 
+
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.body.classList.remove('view-portfolio', 'view-resume', 'view-cv');
+        document.body.classList.add('view-' + btn.dataset.view);
+      });
+    });
+    document.body.classList.add('view-portfolio');
+
+
+    function openCalModal() {
+      const overlay = document.getElementById('cal-modal');
+      const iframe = document.getElementById('cal-iframe');
+      if (iframe && !iframe.src) iframe.src = iframe.dataset.src;
+      if (overlay) overlay.classList.add('active');
+    }
+    function closeCalModal() {
+      const overlay = document.getElementById('cal-modal');
+      if (overlay) overlay.classList.remove('active');
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeCalModal();
+    });
+
   </script>
-</body>
+
+  <!-- Google Calendar Appointment Schedule Popup Modal -->
+  <div class="cal-modal-overlay" id="cal-modal" onclick="if(event.target===this) closeCalModal()">
+    <div class="cal-modal" role="dialog" aria-modal="true" aria-label="Book a 30-Min Call">
+      <div class="cal-modal-header">
+        <span class="cal-modal-title">Book a 30-Min Call — Live Availability &amp; Timezones</span>
+        <div class="cal-modal-actions">
+          <a class="cal-open-ext" href="https://calendar.app.google/WoxRVyiCwZuoLwxg9" target="_blank" rel="noopener">Open in New Tab ↗</a>
+          <button type="button" class="cal-close-btn" onclick="closeCalModal()" aria-label="Close">✕</button>
+        </div>
+      </div>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; padding:0.75rem 1.25rem; background:#141925; border-bottom:1px solid rgba(255,255,255,0.10); font-size:0.86rem; color:#cbd5e1;">
+        <span>Need to reach me directly?</span>
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+          <a href="tel:+33766997234" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">📞 +33 7 66 99 72 34</a>
+          <a href="/cdn-cgi/l/email-protection#7a0815121b14171e1b093a1d171b131654191517" style="color:#ffffff; font-weight:600; text-decoration:none; padding:0.32rem 0.8rem; border-radius:999px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20);">✉️ <span class="__cf_email__" data-cfemail="d0a2bfb8b1bebdb4b1a390b7bdb1b9bcfeb3bfbd">[email&#160;protected]</span></a>
+        </div>
+      </div>
+      <iframe class="cal-iframe" id="cal-iframe" data-src="https://calendar.app.google/WoxRVyiCwZuoLwxg9" title="Google Calendar Appointment Schedule"></iframe>
+    </div>
+  </div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
 </html>
